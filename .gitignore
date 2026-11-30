@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.vercel/
+
+# Arquivos de trabalho do design
+.impeccable/
+
+.vercel
+.env*
+
+# Briefing interno (fica só na máquina)
+PRODUCT.md

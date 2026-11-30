@@ -1,0 +1,9 @@
+{
+  "name": "fourtech-site",
+  "private": true,
+  "description": "Site institucional da FOURTECH com envio do formulário pela Brevo",
+  "engines": { "node": ">=20.12" },
+  "scripts": {
+    "dev": "node server.js"
+  }
+}

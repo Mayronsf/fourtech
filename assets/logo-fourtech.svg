@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 100" role="img" aria-label="FOURTECH — Soluções em produtos digitais">
+  <!-- Placeholder: substituir pelo vetor oficial do logotipo -->
+  <defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0033FF"/><stop offset="1" stop-color="#4CC9FA"/></linearGradient></defs>
+  <path fill="url(#g)" d="M0 35.3 78 0v20.8L0 55.5zM0 63.5l66.1-28.3v20.3L20 74.6v16L0 100z"/>
+  <text x="104" y="66" font-family="Geist, Montserrat, Arial, sans-serif" font-weight="600" font-size="44" letter-spacing="13" fill="#0B1F4D">FOURTECH</text>
+  <text x="106" y="92" font-family="Geist, Montserrat, Arial, sans-serif" font-weight="600" font-size="11.5" letter-spacing="5.4" fill="#0B1F4D">SOLUÇÕES EM PRODUTOS DIGITAIS</text>
+</svg>

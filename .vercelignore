@@ -1,0 +1,9 @@
+.env
+.env.*
+node_modules/
+.vercel/
+# Arquivos de trabalho: não vão para o site público
+.impeccable/
+server.js
+*.md
+docs/

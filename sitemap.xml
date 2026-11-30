@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://SEU-DOMINIO.com.br/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://SEU-DOMINIO.com.br/projetos.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://SEU-DOMINIO.com.br/sobre.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://SEU-DOMINIO.com.br/como-trabalhamos.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://SEU-DOMINIO.com.br/duvidas.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://SEU-DOMINIO.com.br/servico.html?id=estrategia</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://SEU-DOMINIO.com.br/servico.html?id=sites</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://SEU-DOMINIO.com.br/servico.html?id=sistemas-e-saas</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://SEU-DOMINIO.com.br/servico.html?id=dados-e-dashboards</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://SEU-DOMINIO.com.br/servico.html?id=consultorias</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://SEU-DOMINIO.com.br/servico.html?id=automacoes</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://SEU-DOMINIO.com.br/servico.html?id=ui-ai</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://SEU-DOMINIO.com.br/servico.html?id=motion</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <!-- privacidade.html entra aqui só quando sair do rascunho (ver PENDENCIAS.md):
+  <url><loc>https://SEU-DOMINIO.com.br/privacidade.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url> -->
+  <url><loc>https://SEU-DOMINIO.com.br/projeto.html?id=pote</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://SEU-DOMINIO.com.br/projeto.html?id=vanta</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://SEU-DOMINIO.com.br/projeto.html?id=nuar</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://SEU-DOMINIO.com.br/projeto.html?id=radar</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://SEU-DOMINIO.com.br/projeto.html?id=diretrizes-ia</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://SEU-DOMINIO.com.br/projeto.html?id=fourtech-motion</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://SEU-DOMINIO.com.br/projeto.html?id=peter-parker</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <!-- Adicione uma linha por case publicado: https://SEU-DOMINIO.com.br/projeto.html?id=<id> -->
+  <url><loc>https://SEU-DOMINIO.com.br/servicos.html</loc></url>
+  <url><loc>https://SEU-DOMINIO.com.br/agendar.html</loc></url>
+  <url><loc>https://SEU-DOMINIO.com.br/links</loc></url>
+</urlset>
