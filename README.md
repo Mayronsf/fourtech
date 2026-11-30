@@ -4,6 +4,8 @@
 
 Site da FOURTECH: sites, sistemas, SaaS, automações com I.A. e dados para pequenas e médias empresas. Todo o site leva a uma ação: **agendar uma consultoria**.
 
+> **No ar (provisório):** https://fourtech-xi.vercel.app · links da bio: https://fourtech-xi.vercel.app/links
+>
 > **Status:** em construção. Está no ar para testes, mas ainda faltam conteúdos e configurações. A lista completa está em [`PENDENCIAS.md`](PENDENCIAS.md).
 
 ![Início do site](docs/screenshots/home-hero.jpg)
